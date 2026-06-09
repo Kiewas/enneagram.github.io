@@ -532,7 +532,7 @@ a {
 	color: var(--primary-light);
 }
 
-.types-menu-grid a p {
+.types-menu-grid a small {
 	margin: 0;
 	font-size: clamp(0.9rem, 1.5vw, 1.05rem);
 }
