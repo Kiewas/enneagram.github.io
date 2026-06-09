@@ -173,7 +173,7 @@ a {
 	color: var(--primary-light);
 }
 
-.navbar_title h2 {
+.navbar_title-text {
 	font-weight: 700;
 	font-size: clamp(1.1rem, 2vw, 1.5rem);
 	margin-left: 1rem;
@@ -764,7 +764,7 @@ a {
 		padding: 0 1.5rem !important;
 	}
 
-	.navbar_title h2 {
+	.navbar_title-text {
 		font-size: 1.25rem;
 		/* Menší font, aby se logo netlačilo na hamburger */
 		margin-left: 0.5rem;
