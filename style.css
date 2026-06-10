@@ -633,6 +633,10 @@ a {
 		display: block;
 		height: auto;
 	}
+
+	.hero-text {
+		text-align: center;
+	}
 }
 
 
