@@ -125,7 +125,6 @@ a {
 	will-change: filter, transform;
 }
 
-/* Boční dekorativní panely */
 .side {
 	position: fixed;
 	top: var(--navbar-height);
@@ -215,7 +214,6 @@ a {
 	border-color: var(--primary-light);
 }
 
-/* Mobilní hamburger menu tlačítko */
 .navbar__toggle {
 	display: none;
 	flex-direction: column;
@@ -253,7 +251,6 @@ a {
 	width: 90%;
 }
 
-/* 2. Vertikální řazení (pod sebou) pro vybrané sekce */
 .hero-sec,
 .summary,
 .types {
@@ -266,10 +263,8 @@ a {
 	margin: 2rem auto;
 	border-radius: 20px;
 	background-color: var(--translucent);
-	/* Má pozadí */
 	gap: 2rem;
 	max-width: 1400px;
-	/* Unikátní šířka pro Hero */
 }
 
 .hero-sec {
@@ -277,11 +272,9 @@ a {
 	margin: 1rem auto;
 	border-radius: 20px;
 	background-color: var(--translucent);
-	/* Má pozadí */
 	gap: 1rem;
 	text-align: center;
 	max-width: 1200px;
-	/* Hero-sec drží krok s Hero */
 }
 
 .summary {
@@ -289,8 +282,6 @@ a {
 	padding: 4rem;
 	margin: 2em auto;
 	max-width: 1200px;
-	/* ODLIŠNÁ ŠÍŘKA: Užší než Hero */
-	/* Bez pozadí */
 }
 
 .types {
@@ -298,10 +289,7 @@ a {
 	padding: 2rem 3rem;
 	border-radius: 20px;
 	max-width: 1400px;
-	/* ODLIŠNÁ ŠÍŘKA: Jiná než Hero i Summary */
-	/* BEZ POZADÍ - přesně podle zadání */
 }
-
 
 .hero-text {
 	text-align: left;
@@ -328,7 +316,6 @@ a {
 	color: var(--primary-light);
 }
 
-
 .summary-text {
 	background-color: var(--translucent);
 	border-radius: 20px;
@@ -348,7 +335,6 @@ a {
 	text-align: center;
 	margin-bottom: 2rem;
 }
-
 
 .row {
 	justify-content: center;
@@ -451,27 +437,17 @@ a {
    TYPOGRAFIE A FORMÁTOVÁNÍ TEXTU V SEKCI .TYPES
    ========================================================================== */
 
-
-
 .types-intro {
 	font-size: 1.25rem !important;
-	/* Výraznější velikost písma než u běžného textu */
 	line-height: 1.6 !important;
 	color: var(--primary-light) !important;
-	/* Použití tvé hlavní světlé barvy pro zvýraznění */
 	font-weight: 500 !important;
-	/* Středně tučné písmo pro lepší čitelnost */
 	text-align: center !important;
-	/* Úvodní text bude elegantně vycentrován pod nadpisem */
 	max-width: 65ch !important;
-	/* Trochu užší sloupec, aby text působil jako upoutávka */
 	margin: 0 auto 3rem auto !important;
-	/* Vycentrování boxu a větší mezera (3rem) směrem dolů k obsahu */
 	opacity: 0.95 !important;
-	/* Vyšší jas oproti běžným odstavcům */
 }
 
-/* Navigační grid s přehledem typů E1-E9 */
 .types-menu-container {
 	width: 100%;
 	max-width: 800px;
@@ -518,10 +494,6 @@ a {
 	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
-/* .center a {
-	justify-content: center;
-} */
-
 .types-menu-grid a span {
 	background: rgba(255, 255, 255, 0.1);
 	color: var(--primary-light);
@@ -542,7 +514,6 @@ a {
 	font-size: clamp(0.9rem, 1.5vw, 1.05rem);
 }
 
-/* Samotné sekce s podrobným textem */
 .descriptions {
 	padding: 0 clamp(1rem, 5vw, 4rem);
 }
@@ -648,7 +619,6 @@ a {
 /* ==========================================================================
 	  7. RESPONSIVITA (MEDIA QUERIES)
 	  ========================================================================== */
-/* Wide screen layout is handled by max-width caps on each component */
 
 @media (max-width: 1340px) {
 	.hero {
@@ -672,34 +642,25 @@ a {
 		padding-right: 0;
 	}
 
-	/* SKRYTÍ BOČNÍCH DEKORATIVNÍCH PANELŮ */
 	.side {
 		display: none;
 	}
 
-	/* OPRAVA: Roztáhneme vnitřní pozadí na 100 % šířky, 
-	   aby pod 1024px nezůstávaly po stranách prázdné pruhy */
 	.bg-inner {
 		left: 0;
 		right: 0;
 	}
 
-
-
 	.hero,
 	.hero-sec,
 	.summary,
 	.types {
-		width: auto !important;
-		/* Šířka upravena na 90 % pro elegantní boční okraj na mobilech */
-		max-width: 90% !important;
+		max-width: 90%;
 		margin: 7rem auto 1.5rem auto !important;
-		/* Vycentrování na střed */
 		padding: 2rem 1.25rem;
 		box-sizing: border-box !important;
 	}
 
-	/* Přepsání horního marginu pro sekce, které nenásledují ihned po navbaru */
 	.hero-sec,
 	.summary,
 	.types {
@@ -748,40 +709,30 @@ a {
 		flex-direction: column;
 		padding: 2rem;
 	}
-
-	.hero-text {
-		text-align: center;
-	}
 }
 
 
 @media (max-width: 550px) {
 	body {
-		/* VYTVOŘENÍ VĚTŠÍHO ODSAZENÍ: Zvětšeno z původních 0.5rem na bezpečných 1.5rem (cca 24px) z obou stran */
 		padding-left: 1.5rem !important;
 		padding-right: 1.5rem !important;
 		overflow-x: hidden;
-		/* Pojistka proti nechtěnému posunu do stran */
 	}
 
 	.navbar {
-		/* Sladění odsazení navbaru s celým zbytkem stránky */
 		padding: 0 1.5rem !important;
 	}
 
 	.navbar_title-text {
 		font-size: 1.25rem;
-		/* Menší font, aby se logo netlačilo na hamburger */
 		margin-left: 0.5rem;
 	}
 
-	/* Všechny hlavní sekce vycentrované na střed s automatickou šířkou */
 	.hero,
 	.summary,
 	.types {
 		width: auto !important;
 		max-width: 100% !important;
-		/* ÚPRÁVA: První číslo (horní margin) zvýšeno na 7rem, aby odtlačilo obsah pod navbar */
 		margin: 7rem 0 1.5rem 0 !important;
 		padding: 2rem 1.25rem !important;
 		box-sizing: border-box !important;
@@ -792,7 +743,6 @@ a {
 		margin: 2rem 0 1.5rem 0 !important;
 	}
 
-	/* Dokonalé vycentrování nadpisů na střed dostupné plochy */
 	.section-header,
 	.summary-text h2 {
 		text-align: center !important;
@@ -800,7 +750,6 @@ a {
 		margin: 0 auto 1.5rem auto !important;
 	}
 
-	/* Kontejner pro karty – seřazení pod sebe */
 	.row {
 		display: flex !important;
 		flex-direction: column !important;
@@ -811,7 +760,6 @@ a {
 		list-style: none;
 	}
 
-	/* Samotné karty – flexibilní a vycentrované */
 	.card {
 		width: 100% !important;
 		max-width: 100% !important;
@@ -830,8 +778,6 @@ a {
 		top: 1.5rem;
 		left: 1.5rem;
 		font-size: 1rem;
-		/* width: 2rem;
-		height: 2rem; */
 		text-align: center;
 	}
 }
@@ -865,17 +811,14 @@ a {
 
 .footer-brand {
 	flex: 1 1 400px;
-	/* Šířka značky */
 }
 
 .footer-links {
 	flex: 1 1 200px;
-	/* Šířka odkazů */
 }
 
 .footer-info {
 	flex: 1 1 300px;
-	/* Šířka textu o projektu */
 }
 
 .site-footer h2 {
@@ -922,7 +865,6 @@ a {
 .footer-links ul li a:hover {
 	color: var(--primary-light);
 	transform: translateX(5px);
-	/* Elegantní posunutí namísto paddingu */
 }
 
 .footer-bottom {
@@ -939,7 +881,6 @@ a {
 	color: rgba(255, 255, 255, 0.5);
 }
 
-/* Responzivní chování pro menší obrazovky */
 @media (max-width: 768px) {
 	.site-footer {
 		padding: 3rem 1.5rem 1.5rem 1.5rem;
